@@ -13,7 +13,9 @@
 * **implement** a feature and send a pull request
 
 
-## Show usage (even of a subset of commands):
+## Show usage
+even of a subset of commands or your special use case
+
 * http://showterm.io
 * https://youtube.com
 
