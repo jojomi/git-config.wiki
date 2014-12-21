@@ -17,7 +17,7 @@
 
 * http://stackoverflow.com/questions/14848274/git-log-to-get-commits-only-for-a-specific-branch
 * http://365git.tumblr.com/post/519016351/three-ways-of-excluding-files
-
+* http://alblue.bandlem.com/2011/11/git-tip-of-week-git-notes.html, http://git-scm.com/2010/08/25/notes.html
 
 # Fun
 * Random funny git messages: http://whatthecommit.com/ ([suitable for curling](http://wahtthecommit.com/index.txt))
