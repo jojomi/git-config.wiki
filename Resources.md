@@ -8,6 +8,7 @@
 * https://github.com/progit/progit
 * http://www-cs-students.stanford.edu/~blynn/gitmagic/index.html
 * http://gitfaq.org/
+* http://marklodato.github.io/visual-git-guide/index-en.html
 * http://alias.sh/category/6
 * http://ndpsoftware.com/git-cheatsheet.html#loc=in
 
