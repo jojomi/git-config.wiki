@@ -10,7 +10,7 @@
 ## Share code
 
 * **fix** a bug
-* **implement** a feature and send a pull request
+* **implement** a feature and send a pull request (make sure to execute repo/setup.sh before committing so that docs are updated prior to your commits)
 
 
 ## Show usage
